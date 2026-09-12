@@ -40,7 +40,7 @@
 
 Access the main dashboard and connected tools here:
 
-👉 **[apunkelinks.vercel.app](https://apunkelinks.vercel.app/)**
+👉 **[apunkelinks.vercel.app](https://mylinksforyou.vercel.app)**
 
 ---
 
